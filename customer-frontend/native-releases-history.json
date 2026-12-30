@@ -484,5 +484,17 @@
     "channel": "staging",
     "platform": "android",
     "date": "2026-11-22T10:53:51Z"
+  },
+  {
+    "version": "3.4.1",
+    "channel": "staging",
+    "platform": "ios",
+    "date": "2026-12-30T23:56:52Z"
+  },
+  {
+    "version": "3.4.1",
+    "channel": "staging",
+    "platform": "android",
+    "date": "2026-12-30T23:56:52Z"
   }
 ]
